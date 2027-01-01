@@ -1,0 +1,157 @@
+[
+  {
+    "category": "Malayalam",
+    "name": "Malayalam release & promo headlines (Google News)",
+    "url": "https://news.google.com/rss/search?q=Malayalam+%28movie+OR+film+OR+series%29+%28%22first+look%22+OR+poster+OR+trailer+OR+teaser+OR+%22OTT+release%22+OR+%22release+date%22%29+when%3A7d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Malayalam",
+    "name": "Filmibeat Malayalam",
+    "url": "https://www.filmibeat.com/rss/feeds/malayalam-fb.xml"
+  },
+  {
+    "category": "Malayalam",
+    "name": "Saina Movies (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeM3IXubMXTH3LdsMQ3VAhw"
+  },
+  {
+    "category": "Tamil",
+    "name": "Tamil release & promo headlines (Google News)",
+    "url": "https://news.google.com/rss/search?q=Tamil+%28movie+OR+film+OR+series%29+%28%22first+look%22+OR+poster+OR+trailer+OR+teaser+OR+%22OTT+release%22+OR+%22release+date%22%29+when%3A7d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Tamil",
+    "name": "Filmibeat Tamil",
+    "url": "https://www.filmibeat.com/rss/feeds/tamil-fb.xml"
+  },
+  {
+    "category": "Tamil",
+    "name": "Think Music India (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLbdVvreihwZRL6kwuEUYsA"
+  },
+  {
+    "category": "Telugu",
+    "name": "Telugu release & promo headlines (Google News)",
+    "url": "https://news.google.com/rss/search?q=Telugu+%28movie+OR+film+OR+series%29+%28%22first+look%22+OR+poster+OR+trailer+OR+teaser+OR+%22OTT+release%22+OR+%22release+date%22%29+when%3A7d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Telugu",
+    "name": "123Telugu Movie News",
+    "url": "https://www.123telugu.com/category/mnews/feed"
+  },
+  {
+    "category": "Kannada",
+    "name": "Kannada release & promo headlines (Google News)",
+    "url": "https://news.google.com/rss/search?q=Kannada+%28movie+OR+film+OR+series%29+%28%22first+look%22+OR+poster+OR+trailer+OR+teaser+OR+%22OTT+release%22+OR+%22release+date%22%29+when%3A7d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Kannada",
+    "name": "Hombale Films (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCarJoVXH0T2pdtcHBu9J8Bw"
+  },
+  {
+    "category": "Hindi",
+    "name": "Hindi release & promo headlines (Google News)",
+    "url": "https://news.google.com/rss/search?q=Hindi+%28movie+OR+film+OR+series%29+%28%22first+look%22+OR+poster+OR+trailer+OR+teaser+OR+%22OTT+release%22+OR+%22release+date%22%29+when%3A7d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Hindi",
+    "name": "Bollywood Hungama Movie News",
+    "url": "https://www.bollywoodhungama.com/rss/news.xml"
+  },
+  {
+    "category": "Hindi",
+    "name": "Yash Raj Films (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbTLwN10NoCU4WDzLf1JMOA"
+  },
+  {
+    "category": "Hollywood",
+    "name": "FirstShowing Trailers",
+    "url": "https://www.firstshowing.net/category/trailers/feed/"
+  },
+  {
+    "category": "Hollywood",
+    "name": "IMP Awards Posters",
+    "url": "https://www.impawards.com/mainupdates.xml"
+  },
+  {
+    "category": "Hollywood",
+    "name": "Deadline Film",
+    "url": "https://deadline.com/v/film/feed/"
+  },
+  {
+    "category": "Hollywood",
+    "name": "Universal Pictures (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq0OueAsdxH6b8nyAspwViw"
+  },
+  {
+    "category": "Anime",
+    "name": "Anime announcements & new seasons (Google News)",
+    "url": "https://news.google.com/rss/search?q=anime+%28trailer+OR+teaser+OR+%22key+visual%22+OR+%22new+season%22+OR+%22release+date%22%29+when%3A7d+-gossip+-marriage&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Anime",
+    "name": "Anime News Network",
+    "url": "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=w"
+  },
+  {
+    "category": "Anime",
+    "name": "Crunchyroll (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6pGDc4bFGD1_36IKv3FnYg"
+  },
+  {
+    "category": "OTT Releases",
+    "name": "India OTT premiere announcements (Google News)",
+    "url": "https://news.google.com/rss/search?q=%28%22OTT+release%22+OR+%22now+streaming%22+OR+%22digital+premiere%22%29+%28Malayalam+OR+Tamil+OR+Telugu+OR+Kannada+OR+Hindi%29+when%3A3d+-gossip&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "OTT Releases",
+    "name": "Cinebuds",
+    "url": "https://cinebuds.com/feed/"
+  },
+  {
+    "category": "OTT Releases",
+    "name": "JioHotstar (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0PTktRYpZXb6On0_zFKWIg"
+  },
+  {
+    "category": "OTT Releases",
+    "name": "Prime Video India (official YouTube)",
+    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4zWG9LccdWGUlF77LZ8toA"
+  },
+  {
+    "category": "Hollywood",
+    "name": "Hollywood release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Hollywood+OR+Netflix+OR+%22Prime+Video%22%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Anime",
+    "name": "Anime release headlines",
+    "url": "https://news.google.com/rss/search?q=%28anime%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Malayalam",
+    "name": "Malayalam release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Malayalam%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Tamil",
+    "name": "Tamil release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Tamil%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Telugu",
+    "name": "Telugu release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Telugu%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Kannada",
+    "name": "Kannada release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Kannada%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  },
+  {
+    "category": "Hindi",
+    "name": "Hindi release headlines",
+    "url": "https://news.google.com/rss/search?q=%28Hindi%29+%28%22now+streaming%22+OR+%22episode+released%22+OR+%22episode+premiere%22+OR+%22season+premiere%22+OR+%22OTT+release%22+OR+%22now+in+theaters%22+OR+%22release+date%22%29+when%3A3d+-gossip+-review&hl=en-IN&gl=IN&ceid=IN%3Aen"
+  }
+]
